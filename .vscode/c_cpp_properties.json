@@ -1,0 +1,47 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "compilerPath": "${config:idf.toolsPathWin}\\tools\\xtensa-esp-elf\\esp-14.2.0_20250730\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe",
+            "includePath": [
+            "${workspaceFolder}/**",
+            "C:/Users/nguye/esp/v5.4.3/esp-idf/components/**",
+            "C:/Users/nguye/esp/v5.4.3/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include",
+            "C:/Users/nguye/esp/v5.4.3/esp-idf/components/freertos/esp_additions/include",
+            "C:/Users/nguye/esp/v5.4.3/esp-idf/components/freertos/FreeRTOS-Kernel/include"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}",
+                    "C:/Users/nguye/esp/v5.4.3/esp-idf/components"
+                ],
+                "limitSymbolsToIncludedHeaders": false
+            },
+            "defines": [
+                "ESP_PLATFORM",
+                "IDF_VER=\"v5.x\""
+            ],
+            "cStandard": "c11",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
+
+// {
+//     "configurations": [
+//         {
+//             "name": "Win32",
+//             "includePath": [
+//                 "${workspaceFolder}/**"
+//             ],
+//             "defines": [
+//                 "_DEBUG",
+//                 "UNICODE",
+//                 "_UNICODE"
+//             ],
+//             "compilerPath": "${config:idf.toolsPathWin}\\tools\\xtensa-esp-elf\\esp-14.2.0_20250730\\xtensa-esp-elf\\bin\\xtensa-esp32-elf-gcc.exe"
+//         }
+//     ],
+//     "version": 4
+// }
